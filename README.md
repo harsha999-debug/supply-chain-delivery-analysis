@@ -88,7 +88,7 @@ supply_chain_delivery_analysis/
    $$\text{Average Delivery Gap} = \frac{\sum \text{Delivery Gap}}{N_{\text{total}}} = \mathbf{+0.57 \text{ days}}$$
 
 6. **Late-Delivery Risk Rate:**
-   $$\text{Late-Delivery Risk Rate} = \frac{\sum [\text{Late\_delivery\_risk} = 1]}{N_{\text{total}}} \times 100\% = \mathbf{54.83\%} \quad (98,977 \text{ shipments})$$
+   $$\text{Late-Delivery Risk Rate} = \frac{\sum [\text{Late Delivery Risk} = 1]}{N_{\text{total}}} \times 100\% = \mathbf{54.83\%} \quad (98,977 \text{ shipments})$$
 
 7. **Regional Delay Index (RDI):**
    $$\text{RDI}_{\text{region}} = \frac{\text{Regional Delay Rate}}{\text{Baseline Overall Delay Rate (57.28\%)}}$$

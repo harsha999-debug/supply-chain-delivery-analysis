@@ -77,7 +77,7 @@ This study systematically investigates 180,519 global fulfillment transactions f
    - *Denominator:* 180,519 total shipments.
 
 6. **Late-Delivery Risk Rate:**
-   $$\text{Late-Delivery Risk Rate} = \frac{\sum [\text{Late\_delivery\_risk} = 1]}{N_{\text{total}}} \times 100\% = 54.83\% \quad (98,977 \text{ shipments})$$
+   $$\text{Late-Delivery Risk Rate} = \frac{\sum [\text{Late Delivery Risk} = 1]}{N_{\text{total}}} \times 100\% = 54.83\% \quad (98,977 \text{ shipments})$$
 
 7. **Regional Delay Index (RDI):**
    $$\text{RDI}_{\text{region}} = \frac{\text{Delay Rate}_{\text{region}}}{\text{Baseline Delay Rate} \ (57.28\%)}$$
